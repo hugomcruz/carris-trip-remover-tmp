@@ -24,6 +24,6 @@ COPY test_one_trip.py .
 # Create directory for logs
 RUN mkdir -p /app/logs
 
-# Default command - can be overridden
+# Default command - process all trips
 ENTRYPOINT ["python", "main.py"]
-CMD ["--help"]
+CMD ["--all"]
